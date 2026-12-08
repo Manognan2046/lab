@@ -18,6 +18,8 @@ These screenshots show the Ubuntu terminal workflow and a source file opened in 
 
 ![JupyterLab-style file browser](Jupyter.png)
 
+![JupyterLab-style file browser](jupyter2.png)
+
 ## Run locally
 
 Requirements: Node.js and npm.
