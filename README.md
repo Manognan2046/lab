@@ -36,7 +36,7 @@ On `main`, the available lab key is `cv`. The following steps use the current `m
 1. List the lab keys available at the root:
 
    ```bash
-   curl --fail --show-error http://localhost:3000/
+   curl https://cd-rose.vercel.app/
    ```
 
    Expected output:
@@ -48,7 +48,7 @@ On `main`, the available lab key is `cv`. The following steps use the current `m
 2. List the folders in the `cv` lab:
 
    ```bash
-   curl --fail --show-error http://localhost:3000/cv
+   curl https://cd-rose.vercel.app/cv
    ```
 
    Expected output:
@@ -60,7 +60,7 @@ On `main`, the available lab key is `cv`. The following steps use the current `m
 3. List files in the `CV` folder:
 
    ```bash
-   curl --fail --show-error http://localhost:3000/cv/CV
+   curl https://cd-rose.vercel.app/cv/CV
    ```
 
    This returns the available source filenames, including `Q1_Filters_and_Edges.py`.
@@ -68,14 +68,14 @@ On `main`, the available lab key is `cv`. The following steps use the current `m
 4. Fetch a source file as plain text:
 
    ```bash
-   curl --fail --show-error http://localhost:3000/cv/CV/Q1_Filters_and_Edges.py
+   curl https://cd-rose.vercel.app/cv/CV/Q1_Filters_and_Edges.py
    ```
 
    To save it instead of printing it in the terminal:
 
    ```bash
-   curl --fail --show-error \
-     http://localhost:3000/cv/CV/Q1_Filters_and_Edges.py \
+   curl \
+     https://cd-rose.vercel.app/cv/CV/Q1_Filters_and_Edges.py \
      --output Q1_Filters_and_Edges.py
    ```
 
